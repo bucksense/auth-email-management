@@ -9,7 +9,10 @@ const COMPANIES = {
     'toc': 'US Toc',
     'uk-toc': 'UK Toc',
     'dmc-africa': 'DMC Africa',
-    'sanctuary': "A&K Sanctuary"
+    'sanctuary': "A&K Sanctuary",
+    'crystal-consumer-sales': 'Crystal Consumer Sales',
+    'crystal-pcc-admin': 'Crystal PCC Admin',
+    'abercrombiekent': 'AbercrombieKent'
 }
 
 const COMPANY_MAPPINGS = {
@@ -26,6 +29,9 @@ const COMPANY_MAPPINGS = {
         { value: "revenue", label: "Revenue Management" },
         { value: "trade", label: "Trade Sales"},
         { value: "support", label: "Sales Support"},
+        { value: "trade_reservation", label: "Trade Reservation"},
+        { value: "management", label: "Management"},        
+        { value: "onboard", label: "Onboard"},        
     ],
     'sanctuary':[
         { value: "sales", label: "Sales" }
@@ -33,7 +39,18 @@ const COMPANY_MAPPINGS = {
     'dmc-africa': [
         { value: "sales_dmc_toc", label: "Sales DMC to TOC" },
         { value: "sales_dmc_retail", label: "Sales DMC to Retail" },
-    ]
+    ],
+    'crystal-consumer-sales': [
+        { value: "pcc_us", label: "PCC US"} ,
+        { value: "pcc_international", label: "PCC International"} ,
+    ],
+    'crystal-pcc-admin': [
+        { value: "sales_concierge", label: "Sales Concierge"} ,
+        { value: "uk_admin", label: "UK Admin"} ,
+    ],
+    'abercrombiekent': [
+        { value: "guest_relations", label: "Guest Relations"} ,
+    ],
 }
 
 export default function Permissions({}) {
